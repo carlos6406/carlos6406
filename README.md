@@ -1,16 +1,45 @@
-## Hi there 👋
 
-<!--
-**carlos6406/carlos6406** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+##👋 Hola, soy Carlos
 
-Here are some ideas to get you started:
+🎓 Estudiante de Ingeniería Sistemas
+💻 Apasionado por la programación y la tecnología
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+🚀 Sobre mí
+
+Empecé en la programación por curiosidad y con el tiempo se volvió algo serio.
+Actualmente estoy enfocado en mejorar mis habilidades como desarrollador y crear proyectos útiles.
+
+---
+
+🛠️ Tecnologías
+
+- 💻 JavaScript
+- ⚛️ React
+- 🌐 HTML / CSS
+- 🗄️ MySQL
+
+---
+
+📌 Proyecto destacado
+
+📚 Biblioteca Virtual
+
+Aplicación enfocada en el intercambio objetos dentro de una comunidad.
+Este proyecto me ayudó a mejorar en desarrollo móvil y manejo de datos.
+
+---
+
+📊 Estadísticas
+
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=carlos6406&show_icons=true&theme=tokyonight)
+
+---
+
+📫 Contacto
+
+📧 joelviraca@gmail.com
+---
+
+⭐ Gracias por visitar mi perfil
